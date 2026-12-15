@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-11 16:33-0500\n"
+"POT-Creation-Date: 2026-12-15 00:25+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -7417,6 +7417,7 @@ msgstr ""
 msgid "Extensions are not enabled on this server"
 msgstr ""
 
+#, python-format
 msgid "Extensions failed to load: %s"
 msgstr ""
 
@@ -14718,6 +14719,7 @@ msgstr ""
 msgid "Some existing alerts/reports conflict with the new configuration. Please update them first."
 msgstr ""
 
+#, python-format
 msgid "Some extensions failed to load: %s"
 msgstr ""
 
